@@ -1,0 +1,30 @@
+# Variáveis de ambiente e senhas (NUNCA subir)
+.env
+*.env
+
+# Ambiente virtual Python
+venv/
+.venv/
+env/
+
+# Arquivos compilados e cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Banco de dados local (caso use SQLite em algum teste)
+*.sqlite3
+db.sqlite3
+
+# Arquivos estáticos coletados e mídia de usuários
+staticfiles/
+media/
+
+# Configurações de editores (VS Code / PyCharm)
+.vscode/
+.idea/
+
+# Logs e arquivos do sistema
+*.log
+.DS_Store
+Thumbs.db
